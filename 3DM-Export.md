@@ -27,7 +27,7 @@ Blender uses its own Python, so you may need to run pip via Blender's Python:
 1. Download the appropriate wheel from [PyPI — rhino3dm](https://pypi.org/project/rhino3dm/#files)
 2. Unzip it into the addon's `vendor/` folder:
    ```
-   bellas_rhino_bridge/vendor/rhino3dm/  (inside the Blender2Rhino addon folder)
+   blender2rhino/vendor/rhino3dm/
    ```
 3. The addon will find it automatically on next load
 
